@@ -1,17 +1,58 @@
-# my_app
 
-A new Flutter project.
+# Speed Test
 
-## Getting Started
+A Flutter-based internet speed test application designed to measure network performance through domestic and international servers.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **Ping Test:** Measure network response time.
+- **Jitter Test:** Measure variations in network latency.
+- **Download Speed Test:** Measure internet download speed.
+- **Upload Speed Test:** Measure internet upload speed.
+- **Domestic & International Testing:** Test network performance against local and international websites and servers.
+- **Modern Dark UI:** A clean dark interface with colorful, real-time visualizations.
+- **Visual Speedometer:** Graphical speed indicators for a more intuitive testing experience.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Built With
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- [Flutter](https://flutter.dev/)
+- [Dart](https://dart.dev/)
+
+## Screenshots
+
+<!-- Add your app screenshots here -->
+
+| Speed Test | Results |
+|:---:|:---:|
+| Add screenshot here | Add screenshot here |
+
+## Installation
+
+1. Download the latest APK from the [Releases](../../releases) section.
+2. Install the APK on your Android device.
+3. Open the application and start testing your internet connection.
+
+## Development
+
+To run this project locally:
+
+```bash
+git clone <repository-url>
+cd my_app
+flutter pub get
+flutter run
+```
+
+To build a release APK:
+
+```bash
+flutter build apk --release
+```
+
+## Project Status
+
+This project is under development. New features and improvements may be added over time.
+
+## License
+
+This project is currently not licensed for redistribution or reuse.
