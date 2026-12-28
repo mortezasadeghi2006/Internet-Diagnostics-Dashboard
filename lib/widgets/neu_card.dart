@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../constants.dart';
+
+/// کارت نئومورفیک تیره با سایه سه‌بعدی و ریپل هنگام لمس.
 class NeuCard extends StatelessWidget {
   final Widget child;
   final EdgeInsetsGeometry? padding;
@@ -24,34 +27,35 @@ class NeuCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final effectiveBorder = border ??
+    final effectiveBorder =
+        border ??
         Border.all(
-          color: glowColor?.withOpacity(0.3) ?? Colors.white.withOpacity(0.08),
+          color:
+              glowColor?.withValues(alpha: 0.3) ??
+              Colors.white.withValues(alpha: 0.08),
           width: 1.2,
         );
 
     return Container(
       margin: margin,
       decoration: BoxDecoration(
-        color: color ?? const Color(0xFF141C2E),
+        color: color ?? kCardColor,
         borderRadius: BorderRadius.circular(borderRadius),
         border: effectiveBorder,
         boxShadow: [
-          // سایه تاریک سه بعدی پایینی
           BoxShadow(
-            color: Colors.black.withOpacity(0.65),
+            color: Colors.black.withValues(alpha: 0.65),
             blurRadius: 16,
             offset: const Offset(4, 8),
           ),
-          // سایه روشن و برجسته بالایی (Neumorphism / 3D)
           BoxShadow(
-            color: Colors.white.withOpacity(0.06),
+            color: Colors.white.withValues(alpha: 0.06),
             blurRadius: 8,
             offset: const Offset(-3, -3),
           ),
           if (glowColor != null)
             BoxShadow(
-              color: glowColor!.withOpacity(0.2),
+              color: glowColor!.withValues(alpha: 0.2),
               blurRadius: 20,
               spreadRadius: -2,
             ),
@@ -63,6 +67,7 @@ class NeuCard extends StatelessWidget {
         child: InkWell(
           onTap: onTap,
           borderRadius: BorderRadius.circular(borderRadius),
+          splashColor: (glowColor ?? kCyan).withValues(alpha: 0.12),
           child: Padding(
             padding: padding ?? const EdgeInsets.all(16.0),
             child: child,
